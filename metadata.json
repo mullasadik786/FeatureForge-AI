@@ -1,0 +1,6 @@
+{
+  "name": "FeatureForge AI",
+  "description": "AI-powered software engineering benchmark and Harbor-compatible feature task generation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ledger-kit"
+version = "0.2.0"
+description = "Lightweight double-entry financial ledger and invoice reconciliation toolkit."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.unittest]
+test_dir = "tests"
